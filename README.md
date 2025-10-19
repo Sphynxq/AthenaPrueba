@@ -1,2 +1,0 @@
-# AthenaPrueba
-prueba de athena
